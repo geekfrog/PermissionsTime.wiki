@@ -1,1 +1,3 @@
-Welcome to the PermissionsTime wiki!
+
+
+config.yml 配置
