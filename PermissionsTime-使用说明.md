@@ -10,4 +10,11 @@
 
 #### 插件权限:
 
-- 1
+- permissionstime.* 插件的全部权限.
+- permissionstime.me 查看你自己拥有的权限包的权限.
+- permissionstime.packages 查看服务器拥有权限包的权限.
+- permissionstime.give 给予玩家权限包使用时间的权限.
+- permissionstime.set 重置玩家权限包使用时间的权限.
+- permissionstime.remove 删除玩家的某个权限包的权限.
+- permissionstime.removeall 删除玩家的所有权限包的权限.
+- permissionstime.reload 重载配置的权限.
