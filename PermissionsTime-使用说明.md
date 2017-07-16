@@ -1,12 +1,12 @@
 #### 插件命令:
-- /permissionstime - 查看全部命令
-- /permissionstime me - 查看你自己拥有的权限包.
-- /permissionstime packages [权限包名] - 查看服务器拥有的权限包(输入第二个参数可以查看该权限包的详细信息).
-- /permissionstime give <玩家名> <权限包名> <天数> - 给玩家某个权限包N天的使用时间.
-- /permissionstime set <玩家名> <权限包名> <天数> - 重置玩家某个权限包使用时间为N天.
-- /permissionstime remove <玩家名> <权限包名> [是否删除跨服权限 是:t 否:f] - 删除玩家的某个权限包.
-- /permissionstime removeall <玩家名> [是否删除跨服权限 是:t 否:f] - 删除玩家的所有权限包.
-- /permissionstime reload - 重载配置.
+- _/permissionstime_ - 查看全部命令
+- _/permissionstime me_ - 查看你自己拥有的权限包.
+- _/permissionstime packages [权限包名]_ - 查看服务器拥有的权限包(输入第二个参数可以查看该权限包的详细信息).
+- _/permissionstime give <玩家名> <权限包名> <天数>_ - 给玩家某个权限包N天的使用时间.
+- _/permissionstime set <玩家名> <权限包名> <天数>_ - 重置玩家某个权限包使用时间为N天.
+- _/permissionstime remove <玩家名> <权限包名> [是否删除跨服权限 是:t 否:f]_ - 删除玩家的某个权限包.
+- _/permissionstime removeall <玩家名> [是否删除跨服权限 是:t 否:f]_ - 删除玩家的所有权限包.
+- _/permissionstime reload_ - 重载配置.
 
 ***
 
