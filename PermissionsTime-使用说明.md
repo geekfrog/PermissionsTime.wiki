@@ -12,7 +12,7 @@
 
 #### 插件权限:
 
-- **permissionstime.***              插件的全部权限.
+- **permissionstime.***         >     插件的全部权限.
 - **permissionstime.me**             查看你自己拥有的权限包的权限.
 - **permissionstime.packages**       查看服务器拥有权限包的权限.
 - **permissionstime.give**           给予玩家权限包使用时间的权限.
