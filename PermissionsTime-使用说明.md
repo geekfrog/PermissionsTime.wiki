@@ -1,5 +1,7 @@
 #### 插件命令:
-- /permissionstime - 查看指令
+- /permissionstime
+
+ - 查看指令
 - /permissionstime me - 查看你自己拥有的权限包.
 - /permissionstime packages [权限包名] - 查看服务器拥有的权限包(输入第二个参数可以查看该权限包的详细信息).
 - /permissionstime give <玩家名> <权限包名> <天数> - 给玩家某个权限包N天的使用时间.
