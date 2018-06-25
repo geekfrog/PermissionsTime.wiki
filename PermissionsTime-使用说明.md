@@ -4,3 +4,5 @@
 #### [config.yml 配置](https://github.com/geekfrog/PermissionsTime/blob/master/config/config.yml)
 
 #### [packages.yml 配置](https://github.com/geekfrog/PermissionsTime/blob/master/config/packages.yml)
+
+#### [tagNames.yml 配置](https://github.com/geekfrog/PermissionsTime/blob/master/config/tagNames.yml)
